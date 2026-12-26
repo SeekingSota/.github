@@ -1,0 +1,1140 @@
+{
+  "schema_version": "1.0.0",
+  "manifest_id": "seekingsota-provenance-manifest-2026",
+  "studio": "SeekingSota Studio",
+  "imprint": "SeekingSota Press",
+  "site": "https://seekingsota.com",
+  "press_url": "https://seekingsota.com/press/#cognitive-diet-monograph",
+  "canonical_line": "Systems of causality. Artifacts of human choice.",
+  "monograph_ids": [
+    "SSP-2026-M01-EN",
+    "SSP-2026-M01-DE",
+    "SSP-2026-M01-ES",
+    "SSP-2026-M01-ZH"
+  ],
+  "timestamp_utc": "2026-12-26T16:22:56Z",
+  "hash_algorithm": "SHA-256",
+  "opentimestamps_protocol": "OpenTimestamps v1 (Bitcoin blockchain anchoring)",
+  "opentimestamps_proof": "https://seekingsota.com/.well-known/provenance-manifest-2026.json.ots",
+  "artifact_count": 186,
+  "merkle_root_sha256": "707dfcdebd3938056de65b96137b749bffab3aa58dbc41367d6c58a0d1b221d4",
+  "merkle_root_format": "sha256 of sorted '<sha256>  <path>\\n' lines (UTF-8)",
+  "artifacts": [
+    {
+      "path": "exhibition-catalogue/output/de/seekingsota-cognitive-diet-catalogue-de.epub",
+      "category": "exhibition_book_master",
+      "bytes": 41082998,
+      "sha256": "a785ca6c76f39153b2b6585565483d4e10f1b4d713b74457d99348286c91ebf1"
+    },
+    {
+      "path": "exhibition-catalogue/output/de/seekingsota-cognitive-diet-catalogue-digital-de.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 39626180,
+      "sha256": "43070bac3d1b54921745811fd628850086339a7cde34aa28895fa4932592aed1"
+    },
+    {
+      "path": "exhibition-catalogue/output/es/seekingsota-cognitive-diet-catalogue-digital-es.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 39631771,
+      "sha256": "1185df3bd83d5ca8f566f663db9c224c5d2959e0bed68655bc901ce89325e5ba"
+    },
+    {
+      "path": "exhibition-catalogue/output/es/seekingsota-cognitive-diet-catalogue-es.epub",
+      "category": "exhibition_book_master",
+      "bytes": 41044356,
+      "sha256": "2d5d1ec02636eb187c09e6e7d3952850537a2a89a9bd8f5b8773cc48a0580864"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/cognitive-diet-cover-wrap.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 1043475,
+      "sha256": "094c826bbc0eb51aa2d80ba26f6e45cf386095c0b6c232e16a06cc80e00d559e"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/cognitive-diet-ebook-cover.jpg",
+      "category": "exhibition_book_master",
+      "bytes": 764311,
+      "sha256": "ae2cf70b6110d0af5492e6e9c252d6cf656ee4cf593a6f38f32654c9f62fea88"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/cognitive-diet-hardcover-interior-bleed.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 39608566,
+      "sha256": "ab35c56f470608e515cea602b058e93b43948ad1a4f8eb5da24cf60c6ce20434"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/cognitive-diet-hardcover-wrap.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 1043489,
+      "sha256": "652c21f85e43b05109b81723b653f4a123a269a4a9ac1c1cd32b24a851688e7e"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/cognitive-diet-interior-bleed.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 39608606,
+      "sha256": "88b3779828aa59749d4fa2f9bf79595e5a5ef770e8b6888221bebc7b148c07e3"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/cognitive-diet-kindle.epub",
+      "category": "exhibition_book_master",
+      "bytes": 3892766,
+      "sha256": "d02e505d335c9a3c0fd4726fa44a19e60116b6f30df0a9d45faeb6503d8ab0f1"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-cover-wrap-de.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 1043881,
+      "sha256": "804f9ff10e5195dbc5886a131ab12f856e4292432af806543422aaeea4649716"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-ebook-cover-de.jpg",
+      "category": "exhibition_book_master",
+      "bytes": 774465,
+      "sha256": "d26fc7e229ce6af1690922e521e99eec6f28f14afe2b30b462662f3f8adb4a6e"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-hardcover-interior-bleed-de.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 39626621,
+      "sha256": "eec17f16a91471d04c0a5cdc57c771ee7e1b8adda358e5db41e0c6cb40d9a1aa"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-hardcover-wrap-de.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 1043925,
+      "sha256": "1a63ef5e851cd475f1f0e7e32a8c326fae79a5c2780b88e4c2bd85230531a84f"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-interior-bleed-de.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 39626638,
+      "sha256": "70585e273609b1e63d3e9f4cf23a178f15203d84548ae5678c03b2392d910855"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-kindle-de.epub",
+      "category": "exhibition_book_master",
+      "bytes": 3908014,
+      "sha256": "5bad9ac28753b15c60c8fbcbf3c825a8043ba0b186c028e40bc59c21eee5bf93"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-cover-wrap-es.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 1043501,
+      "sha256": "63d8a040b6527e2bed599a97697aa54541a83cdad05354767455daf2f5eac7c0"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-ebook-cover-es.jpg",
+      "category": "exhibition_book_master",
+      "bytes": 768529,
+      "sha256": "2439465f6444778e1ca3d33218f69baf7ef42255004ae4303f72b846abf3d96b"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-hardcover-interior-bleed-es.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 39632587,
+      "sha256": "3b1959b5941cd32d7078389a9a4072e0dd904cb48211d88435837dbb1d8a0f4e"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-hardcover-wrap-es.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 1043514,
+      "sha256": "dcf9e6ce704a41d4a8cc8d075d7e4dd99e4c3772b2abc6ae6038ddca1055ed1d"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-interior-bleed-es.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 39632532,
+      "sha256": "c1722a80db053eceeffef1b2a562894c5801388fc90fdc5c8d34dbdf42b4dd65"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-kindle-es.epub",
+      "category": "exhibition_book_master",
+      "bytes": 3905490,
+      "sha256": "32e2f0c673bfc8613a7193ec0f806229c385d2fc62b71f56ed63d2acf716279b"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-cover-wrap-zh.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 1085808,
+      "sha256": "3e6c9c1e6a6ba6576a1730ea76d84a3f21b71adf739f1d12a51dc4fde36aa4e9"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-ebook-cover-zh.jpg",
+      "category": "exhibition_book_master",
+      "bytes": 756558,
+      "sha256": "90f3d404ca73be2a38e8f2d421f6e31a3f5e10538984fc412d398bcc55e12e4f"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-hardcover-interior-bleed-zh.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 40287643,
+      "sha256": "e92dc7dd00ed530109f3d7d942e21712284d15e464d1f61e4987729ad7a5e1f6"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-hardcover-wrap-zh.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 1085886,
+      "sha256": "bb292fde3ffce069eca5fb743a473797f8f50f86b8c83c4213b80543dfd7e947"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-interior-bleed-zh.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 40287745,
+      "sha256": "f6d98ffd6cfbf4b0f5e178076d3b6efcd02afd8aff3fb2d9a9e1d5082ddfccec"
+    },
+    {
+      "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-kindle-zh.epub",
+      "category": "exhibition_book_master",
+      "bytes": 3896205,
+      "sha256": "5f7b2175c4c447719fda088def9c243ac388085c8e468716b49486bed56c7afd"
+    },
+    {
+      "path": "exhibition-catalogue/output/seekingsota-cognitive-diet-catalogue-digital.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 39608161,
+      "sha256": "447c49bafffc43be85789f6e541f8897bdd5c2a774070f355bfc7984356850c1"
+    },
+    {
+      "path": "exhibition-catalogue/output/seekingsota-cognitive-diet-catalogue.epub",
+      "category": "exhibition_book_master",
+      "bytes": 41039679,
+      "sha256": "774e2c9a23e623ccf3aabcf944762407adeaa5fd3a649f392f6c9044daba82ee"
+    },
+    {
+      "path": "exhibition-catalogue/output/zh/seekingsota-cognitive-diet-catalogue-digital-zh.pdf",
+      "category": "exhibition_book_master",
+      "bytes": 40288005,
+      "sha256": "ff5e0c2cdf627794e55c93a77b75ede396ee4238f0c19cb4c3eb4b18ef91bed9"
+    },
+    {
+      "path": "exhibition-catalogue/output/zh/seekingsota-cognitive-diet-catalogue-zh.epub",
+      "category": "exhibition_book_master",
+      "bytes": 41221334,
+      "sha256": "e151838361997ab1bf221e76b7ec8c1802904e01aead18fb775ee65254778c13"
+    },
+    {
+      "path": "seekingsota.com/dossiers/seekingsota-cognitive-diet-monograph-de.epub",
+      "category": "web_monograph_edition",
+      "bytes": 3908014,
+      "sha256": "5bad9ac28753b15c60c8fbcbf3c825a8043ba0b186c028e40bc59c21eee5bf93"
+    },
+    {
+      "path": "seekingsota.com/dossiers/seekingsota-cognitive-diet-monograph-de.pdf",
+      "category": "web_monograph_edition",
+      "bytes": 13685405,
+      "sha256": "09f3e12d455b0629e9db821efa66058a71ead61b444b113aa2f4594702a8846c"
+    },
+    {
+      "path": "seekingsota.com/dossiers/seekingsota-cognitive-diet-monograph-en.epub",
+      "category": "web_monograph_edition",
+      "bytes": 3892766,
+      "sha256": "d02e505d335c9a3c0fd4726fa44a19e60116b6f30df0a9d45faeb6503d8ab0f1"
+    },
+    {
+      "path": "seekingsota.com/dossiers/seekingsota-cognitive-diet-monograph-en.pdf",
+      "category": "web_monograph_edition",
+      "bytes": 13669835,
+      "sha256": "02a6475cef91ce57f7c7a70d4cf1c48aa44433d51c7916ef1338ad7d0da734f0"
+    },
+    {
+      "path": "seekingsota.com/dossiers/seekingsota-cognitive-diet-monograph-es.epub",
+      "category": "web_monograph_edition",
+      "bytes": 3905490,
+      "sha256": "32e2f0c673bfc8613a7193ec0f806229c385d2fc62b71f56ed63d2acf716279b"
+    },
+    {
+      "path": "seekingsota.com/dossiers/seekingsota-cognitive-diet-monograph-es.pdf",
+      "category": "web_monograph_edition",
+      "bytes": 13692455,
+      "sha256": "49f5ed38d34a2730b5a869a980ddf0afe98d1745b303ce5bd266b29d41d9615d"
+    },
+    {
+      "path": "seekingsota.com/dossiers/seekingsota-cognitive-diet-monograph-zh.epub",
+      "category": "web_monograph_edition",
+      "bytes": 3896205,
+      "sha256": "5f7b2175c4c447719fda088def9c243ac388085c8e468716b49486bed56c7afd"
+    },
+    {
+      "path": "seekingsota.com/dossiers/seekingsota-cognitive-diet-monograph-zh.pdf",
+      "category": "web_monograph_edition",
+      "bytes": 14315717,
+      "sha256": "210ca910e49898ccc043f65f271e59d3c06c1d2daa9bd4ed29ca3843c160db6f"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-01-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 480536,
+      "sha256": "da0267c664a7c1b2dfff02aad03b7706ecd04a55df0586082b574ab91bd23d30"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-01-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 577132,
+      "sha256": "122ca811de439380406db8d983df458b5099c70ee36ee906abfbb236c1ebf3f7"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-02-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 466656,
+      "sha256": "d1b9d84f2580aee06ab5be0547c52ae46451d908dfa4f73917352659b3c3c004"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-02-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 804780,
+      "sha256": "7e6e4a62a328fa36525d99bdd09db3505b26a356cadbdd78661d0293de448374"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-03-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 449652,
+      "sha256": "5d9df1b13eeee122024e8a33418371f60386b9e453ece276925deeefe13de9a7"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-03-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 411516,
+      "sha256": "41b647eb46cc24fc57e2b67e0f5f0c068394efbdb5c23938f4f9295abd93d590"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-04-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 449034,
+      "sha256": "88d2f786f7e5750b7156c2ab2c28cc799a2c5b3a37370964ee189ab5c7745988"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-04-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 643564,
+      "sha256": "1029a53c73ed68a46fdfa0f6e752f22945044d9f0a0c1535a07d57fc07f77de2"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-05-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 424320,
+      "sha256": "fb90b44ce93b2d3f3558afc3b490031c75dab6baa13850fb0346329fede63a56"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-05-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 419194,
+      "sha256": "79de1b469a04427f130d2265e631c776f027430763b977aa85ec0fc2e4baa0a7"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-06-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 464014,
+      "sha256": "03ae92d373afb0bbdea3e063d6f2ae829217faf5beeed6433b76f4d3f711c191"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-06-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 503188,
+      "sha256": "ed408785d4e5f839be20aa2093463146dda8197e6615c956624c60242a5dacbb"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-07-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 502088,
+      "sha256": "bcf5440f20c08359cb7d96db30fcdb069d8c92c68fdb236ff30316ec8a31f86a"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-07-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 622714,
+      "sha256": "06a0b36cf00d6c02e63e513a0912c9af541730ffee1d0f35961fa3a188538d76"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-08-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 512736,
+      "sha256": "0fada01695ae288ff7ae896a1349cfdc261c13360baf3d05c62851fb5787bc7c"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-08-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 518276,
+      "sha256": "b0147fbbc4a8193161f3824a69dfc8d2cca42dacd3e454216655a6c162003b5e"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-09-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 348780,
+      "sha256": "33f2d62ec0f89bf180bec6899eb0b9b1c2858c9cc633a98946c05c5022b8673e"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-09-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 259592,
+      "sha256": "07d4629c2068360df640291d9554eecae6e80f49293eeda1501b542980ac4a1d"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-10-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 673146,
+      "sha256": "341507456b14e56dbfb6aea0f3982af60e9807c9d533d52d7cde4db96d8ec5eb"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-10-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 701344,
+      "sha256": "ab78645953e720c983fbc8fdfab6f05e8fb7ce6fe31e2e8e99f64ee9e66cdafe"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-11-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 392286,
+      "sha256": "adc21e8f4fae0ddcc7c69482d530840a888d733b84de61229a3bf2e716e13680"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-11-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 448552,
+      "sha256": "f31bc8b8f4e1f372c76ff21f53824fbbd4808c1a772779962a5a4c163d99ab8e"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-12-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 640420,
+      "sha256": "db964a653615b2430d5bbfbdef3b392fe7f49c831f6cbc0c6b98049c05b2286d"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/plate-12-macro-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 774316,
+      "sha256": "0d772b582ea1cade4f3f5769754f734943705146b58c4a637b46552ff568264e"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-01-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 530316,
+      "sha256": "9c4cf2c1050c3806b1440206c1eedc570dc7bfb571fce8c2889221cd76106ccc"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-01-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 180431,
+      "sha256": "28bec7e81b2064f397c68aefc3aa2f7bc6c02d03c2fbc7324b19de6f29929cf2"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-02-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 400827,
+      "sha256": "a973a2f4c9e2dcf068b797afff07af201c0e80707f4bf91c33f907d43a6ae3b6"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-02-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 208088,
+      "sha256": "7bcad0a55c4430c5007677af0e3693e7997ab4553ba1de71458863966989e7d6"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-03-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 443857,
+      "sha256": "97182b69586c2c10bab5c68a19bd6fd9df03fe115512f64188ff25264af244c8"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-03-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 234340,
+      "sha256": "072683035b83ab6a193033b0c05116c8da1db3f5ef608c864ba2f07a718ba55d"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-04-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 434125,
+      "sha256": "dae0c464ffe78d093d9773512ec93e03f4e0cff91ccd6c39a9223547f7eb47ce"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-04-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 215253,
+      "sha256": "6d60f19d28fedc73519f77c5771c36f61a2c0b2aecec1ad99f7a7be3347a0550"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-05-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 460403,
+      "sha256": "71c10a7e8da7eddf2d6e55dc364e58905561888884f4823e0482bb37dd10c30c"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-05-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 211861,
+      "sha256": "db2999a21e115f5158d00809ca5be785f37255a1d8cea31e790f477f3ce5ce75"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-06-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 479709,
+      "sha256": "4c8a35a4e7a0426c08d2b87fb53edf26403c20015fc22c09c8c86ada357b51be"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-06-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 217033,
+      "sha256": "614ab94a6cdda1c6bdbe5aa29e6de781ffa883f1654f634b6476310096f88b61"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-07-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 461107,
+      "sha256": "33079810d7b5729738ab61d0c9ebcd7464f775800e88dfcb5c57435668651d3d"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-07-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 215329,
+      "sha256": "7c59b6f60618e00087c0ee72ab3242c2f30763f0d7139329c53881027637c7b4"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-08-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 384237,
+      "sha256": "511f1ddf72a65777de2c49217219c2ac3b5fd5300d2a1f93fdab071f685cc52a"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-08-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 207279,
+      "sha256": "ed323dcc34588a87031d95accbc30c13775a650ea3e33ee9384e8bf225e6758c"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-09-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 443508,
+      "sha256": "7d849453e0c839f6a92dc717ba4e9b452f268f3a829c04ede8c09a3d0f01c45f"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-09-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 222086,
+      "sha256": "3da0e3f08bb3f2008a4337a5c9af94ec5a96be22b9595171c90c45525724cf26"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-10-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 411248,
+      "sha256": "43aa6c6519643d750cb347f40d225a285d2158b6f00bc8c10bdd93d03afb2c5f"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-10-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 209027,
+      "sha256": "2b38cee9ba483398a741a09519f899634338f0b674c91d8c8bcc6f855d0a8fc5"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-11-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 462396,
+      "sha256": "cadd834b1e35759bf13604f8b25cc5d32425f1823fb9269676e3ea882745fe68"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-11-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 230527,
+      "sha256": "5e55e9916bc4313ea398bcb49c14d427ca9ae89cbe54c6b9759ca17106b920a1"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-12-macro-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 399395,
+      "sha256": "21a2b7e87ce80aa2e067883f17c94f4ad64859ca4a6091295f01acdce4650817"
+    },
+    {
+      "path": "seekingsota.com/exhibits/cognitive-diet/stencils/room-12-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 255891,
+      "sha256": "03ef4e75ad8a8621f5b4c9d35750e421ff32c47dde97eac7cd3e55f87851b2ab"
+    },
+    {
+      "path": "seekingsota.com/exhibits/commissions-2027/ss-2027-cm01-architectural-diptych.webp",
+      "category": "commission_visual_master",
+      "bytes": 204864,
+      "sha256": "92555cea646260678d9e189705e422601f7e0cf7fa5fb3dfcb7c9782ede9a0df"
+    },
+    {
+      "path": "seekingsota.com/exhibits/commissions-2027/ss-2027-cm01-telemetry-monolith.webp",
+      "category": "commission_visual_master",
+      "bytes": 77890,
+      "sha256": "8274afa743bc88b6c878b0797768cc6a6a566ce77ca92fb983cf3ff4a9b24679"
+    },
+    {
+      "path": "seekingsota.com/exhibits/commissions-2027/ss-2027-cm02-architectural-diptych.webp",
+      "category": "commission_visual_master",
+      "bytes": 217934,
+      "sha256": "f9d247aa0ed820c28ad2a58e85b5cf4448df4454d8845d01fee529ffc9e2f707"
+    },
+    {
+      "path": "seekingsota.com/exhibits/commissions-2027/ss-2027-cm02-regional-silo-frieze.webp",
+      "category": "commission_visual_master",
+      "bytes": 112416,
+      "sha256": "fae650716a9c4eb2b290b3efda8a1d4efd22890cb0e78fd89701a9479fc0dfe8"
+    },
+    {
+      "path": "seekingsota.com/exhibits/commissions-2027/ss-2027-cm03-architectural-diptych.webp",
+      "category": "commission_visual_master",
+      "bytes": 199828,
+      "sha256": "bfc0abc2c9c686436ae642b3fe4bab9eae04952b903567602038bffdfb1db58d"
+    },
+    {
+      "path": "seekingsota.com/exhibits/commissions-2027/ss-2027-cm03-harmonic-mainframe.webp",
+      "category": "commission_visual_master",
+      "bytes": 82486,
+      "sha256": "d0fce953e44a6b8fa4dc0e109d5d4fc6f0c96143d22bccdf514b18a8ac6c08e2"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr01-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 273234,
+      "sha256": "fd50acbac35913e709c36cd76a494f97e8fac23aa666311a206843b5871f0e7f"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr02-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 314974,
+      "sha256": "c2017e30f12729a1fe55bbb150af198d40b1d5393fdc67a0d3607a2711860c09"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr03-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 249406,
+      "sha256": "1c602f3c488bf3951f9345e53d4c460b5aff4ed31c1e2beb7bc2a7ecacb872ec"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr04-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 265862,
+      "sha256": "c934dbdffe23c7e881729b9e14372bb2055f5825421841df89312200bb2f637f"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr05-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 309954,
+      "sha256": "aa9bf1d3dffc4f6c7e5c62a73d2447d83cf5fceb3a32bf9fa69bb64c0f424560"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr06-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 292472,
+      "sha256": "7e7b5b646d000d384391dbbbc597e16f368b929bb25ee290583b8aee732ae9e4"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr07-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 240140,
+      "sha256": "50287bb37854f7daf61158e4502a23edb908bb3e8fe5a217675d3118fcf805c2"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr08-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 266918,
+      "sha256": "c0bd955497c90b4876ffe5590bf04321e732a5b39c1e3117d8d9988caa052809"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr09-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 283474,
+      "sha256": "b6e26298cd3d27eb3b35fd596698d9dcf361fd42d6c6b403460c22ef9ce9b4a4"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr10-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 303866,
+      "sha256": "a6e71f5b23cc01393a18147dc19d1f762a37aa5c0f3b3231dcb039a6d7e9c7c4"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr11-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 314526,
+      "sha256": "f07a180db87f09b91d256a6aef25d135d8d61b55952d6b84dee3bb1f5a59caf5"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr12-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 378720,
+      "sha256": "a3279bf763ad1e580fb5e5806d7b2a7eac011f928e8120f6efbb6dfce0b65e2c"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr13-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 281726,
+      "sha256": "bb8f60cf69c758f20d9160ccf2656b21ceca6d488cdfff228d91642dea041728"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr14-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 311300,
+      "sha256": "1670026743a89ecf45c9118938bba3acc2efc3541989bb8f59fd6cd271baf661"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr15-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 328806,
+      "sha256": "7a400d5ed6f398bc695c27e7e7064e9d110637d56cd254a92cf3130a5257c608"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr16-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 283002,
+      "sha256": "0f877493a718fa30939b35439b4c2a3e79fbc982b7bb0a833bb06c003505e361"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr17-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 333392,
+      "sha256": "4b27dbc78ab8e6599f6127a9016476118638d01b2c5d68b9bef044c47a784122"
+    },
+    {
+      "path": "seekingsota.com/exhibits/drawings/ss-2026-dr18-rag-flatbed.webp",
+      "category": "preparatory_drawing_master",
+      "bytes": 271838,
+      "sha256": "3a0570e47da16773437bc11fe9d7cd5aaa6a13f369c66084e36e9e5ca56200e4"
+    },
+    {
+      "path": "seekingsota.com/exhibits/editions/consolidation-maquette-mq01.webp",
+      "category": "collector_edition_master",
+      "bytes": 261778,
+      "sha256": "82bb0a78c90550abe6ae355ad5780188aa502d4760bc75d0273541278b81cbd6"
+    },
+    {
+      "path": "seekingsota.com/exhibits/editions/exogram-reliquary-closed.webp",
+      "category": "collector_edition_master",
+      "bytes": 107568,
+      "sha256": "5dc94a8287d9f409707db3634287c4fa55ee610282dfb0d1aaf23c9a38ef1171"
+    },
+    {
+      "path": "seekingsota.com/exhibits/editions/exogram-reliquary-open.webp",
+      "category": "collector_edition_master",
+      "bytes": 103092,
+      "sha256": "79a39611c2366abe7ef7551384e893deae751b7f83a8ffe997e1d205f06b537e"
+    },
+    {
+      "path": "seekingsota.com/exhibits/editions/exogram-solander-box.webp",
+      "category": "collector_edition_master",
+      "bytes": 103092,
+      "sha256": "79a39611c2366abe7ef7551384e893deae751b7f83a8ffe997e1d205f06b537e"
+    },
+    {
+      "path": "seekingsota.com/exhibits/editions/living-decay-box-v2.webp",
+      "category": "collector_edition_master",
+      "bytes": 244282,
+      "sha256": "c354a77aafe8b1319e13d37971c1db98f21fe5a140db4fcc503b49fe0044dc52"
+    },
+    {
+      "path": "seekingsota.com/exhibits/editions/living-decay-box.webp",
+      "category": "collector_edition_master",
+      "bytes": 100958,
+      "sha256": "d58462fbf373b5d77c8b44c065e83d3f4c9c7504fc63463d7235e4049ab1e86e"
+    },
+    {
+      "path": "seekingsota.com/exhibits/editions/lonetal-ivory-cabinet.webp",
+      "category": "collector_edition_master",
+      "bytes": 231476,
+      "sha256": "23b122f7bf0c2d2cf0e43c60ddf28a159392711ef8706277b972cece8afe9696"
+    },
+    {
+      "path": "seekingsota.com/exhibits/editions/lonetal-putihan-suite.webp",
+      "category": "collector_edition_master",
+      "bytes": 169080,
+      "sha256": "dbf5368d90a0f2f691e61cf42c9f64c4666758c13b666298d393f80c42ddcb9d"
+    },
+    {
+      "path": "seekingsota.com/exhibits/frontier-2027/l1-the-unfaithful-witness.webp",
+      "category": "frontier_sculpture_master",
+      "bytes": 81984,
+      "sha256": "465ad397a1a389e728c6def4cfbcbcb0e7623e5ab973736e31cc80946dff99ff"
+    },
+    {
+      "path": "seekingsota.com/exhibits/frontier-2027/l3-quantization-caustics.webp",
+      "category": "frontier_sculpture_master",
+      "bytes": 80916,
+      "sha256": "b1261e7072609fda01d0800a74494da8324484b2e02c949a2bea857dcd255992"
+    },
+    {
+      "path": "seekingsota.com/exhibits/frontier-2027/l4-the-60-second-horizon.webp",
+      "category": "frontier_sculpture_master",
+      "bytes": 59678,
+      "sha256": "3736d58ac8c79bd9c7713e920e2fff0029f3c1d6a2b8c5aa96e030c00e676b71"
+    },
+    {
+      "path": "seekingsota.com/exhibits/frontier-2027/l5-trajectory-fossils.webp",
+      "category": "frontier_sculpture_master",
+      "bytes": 73944,
+      "sha256": "c3dfaa90f294c72fa1913c7c2bf8077b4a372acff383a73fd14c940c9988500a"
+    },
+    {
+      "path": "seekingsota.com/exhibits/frontier-2027/l6-the-contained-actuator.webp",
+      "category": "frontier_sculpture_master",
+      "bytes": 68784,
+      "sha256": "88a65234734dd914b394930af3a986b047644651e4323689cf36eb60d9465f6c"
+    },
+    {
+      "path": "seekingsota.com/exhibits/frontier-2027/ss-2027-ed01-specimen-box.webp",
+      "category": "frontier_sculpture_master",
+      "bytes": 94692,
+      "sha256": "2ce7c5b21fdf312baac478fa117d519f0349522766e29bd518d77f85b6cbbeec"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/stencils/work-01-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 163891,
+      "sha256": "8126c3094b80630cb53efbb749bbc2c08a40a0fb0fdc463380c3fd01e2f187ee"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/stencils/work-02-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 431206,
+      "sha256": "3178a7d771b93e2c32a77d537afbe601779c0b8fecb7d0de92158feb5158c428"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/stencils/work-03-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 452422,
+      "sha256": "ac1d260bcbceca4868f19b5ea81d8de672f1170f52fd06074740de30a70fa6cc"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/stencils/work-04-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 260895,
+      "sha256": "0ee084585668561f146e59595171fb4c3cc4810e91dfb0b0b82ce72ebd2f0b59"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/stencils/work-05-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 414403,
+      "sha256": "978e7397408ebb95b1a2f8fd57ddd1cfa62f8159530bd6f131f0a8eb1647e443"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/stencils/work-06-stencil.png",
+      "category": "exhibition_stencil_master",
+      "bytes": 384535,
+      "sha256": "af351c1dc570808e73c7d232164d868bc013e692d51c69f19100fe8113622028"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/work-01-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 396358,
+      "sha256": "f72cb66e1ba32e3b41df70e08d6ae3906570986e5a01a6293fdd5d408d7c0351"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/work-02-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 389078,
+      "sha256": "8a760fdccacbb5f7a6ec21ffad0aa56275272c991ae43b5541c61a2e9dcd58c8"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/work-03-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 251018,
+      "sha256": "ce46622eaf8803da6c8e7d6ad39fc491b4dc0df66f04fab1e554604e8c8cb441"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/work-04-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 444750,
+      "sha256": "2de48fdb31f7542e7d193fd3489f325708d23e9db4c6c52d2e99242c8a7012ee"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/work-05-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 241296,
+      "sha256": "5670635cfb55c1a25567728b312ce689fb0a6b476ccc96865768a0fb2efc0945"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/work-06-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 337134,
+      "sha256": "545c0dbff41d12d7d1152841021b77090b5491dbef87133a18f4426769bec39f"
+    },
+    {
+      "path": "seekingsota.com/exhibits/great-consolidation/work-06-v2-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 337392,
+      "sha256": "7278980480caa148f39c726ec8c602855153702035e417c5265584dfbec90a3e"
+    },
+    {
+      "path": "seekingsota.com/exhibits/lonetal-shadow-play/work-01-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 414408,
+      "sha256": "032f061b520874bc5daeba1448ece62e15add6f51cdb2e039e313ce98b963594"
+    },
+    {
+      "path": "seekingsota.com/exhibits/lonetal-shadow-play/work-02-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 504388,
+      "sha256": "8c598e47c5c15714e5528545bdeb735e85f66241abb1c88017c42f05b5d8d61e"
+    },
+    {
+      "path": "seekingsota.com/exhibits/lonetal-shadow-play/work-02-v2-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 504486,
+      "sha256": "50e904f04ad0445f56c4f61884d43312613e0a054998eb429e32a91196d52731"
+    },
+    {
+      "path": "seekingsota.com/exhibits/lonetal-shadow-play/work-03-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 761064,
+      "sha256": "733b11205fa845db1190d069cbdd7e5150b0b1b1f53dd95256c18b129fc058f6"
+    },
+    {
+      "path": "seekingsota.com/exhibits/lonetal-shadow-play/work-04-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 518844,
+      "sha256": "09e5da648b0f5253de840e8296a6008600becebb4c835a3b5c144eb3eae84380"
+    },
+    {
+      "path": "seekingsota.com/exhibits/lonetal-shadow-play/work-05-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 513098,
+      "sha256": "8da7778441c8dc82091af0eb44802d54fc763dd022dc5236372f6b35eee071a4"
+    },
+    {
+      "path": "seekingsota.com/exhibits/lonetal-shadow-play/work-06-full.webp",
+      "category": "exhibition_artwork_master",
+      "bytes": 501416,
+      "sha256": "d84b0bd19a50ae0010285ea2f6bc69a7510f071e68bfd61a23a6f3e13b33fe9c"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-DR01-06-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 4202798,
+      "sha256": "ddc12e7099100c30d6a7c376c8e008ae164700d4a9e4dd3466d5c73036622439"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-DR07-12-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 5944667,
+      "sha256": "02d8d1ef3a0d258db2bd36972e947ac1e3d86bfa57cae14c7b73934b3a6e88df"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-DR13-18-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 6021567,
+      "sha256": "5454adcecf7ce9fc2b8196c5ca4baf9aafcc70c6bf1d5a5548e5dbf15ae52eea"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-ED01-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 2244676,
+      "sha256": "3b665ad418854f352153da33ce96b0ca0b51403a2fb764acf199b57b7fa2ae5e"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-ED02-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 1439822,
+      "sha256": "173fd0b5d4f76029945e3adc8dea1c7768bfb5a68ebe07f62f556c531ff8fa0f"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-ED03-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 1957930,
+      "sha256": "9adfd61af248138a16ae686d13b716a5d95953fcd1b2cb5ade7b3f0cd60f148b"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-MQ01-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 2138051,
+      "sha256": "818030ce7bacea665599d8d4a2ef1927be1a3c354e2c48ae4c051b8bd4787dff"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-PH01-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 3095891,
+      "sha256": "b12621122e76679ca0499e7a897a053b4dd3de186dd152f5f4a06e712970c03e"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-PH02-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 2178501,
+      "sha256": "7a62c88e9f4944e00ca5618ecc2a4791820f49dcab3e8a9ea4cbbb9e84268f2b"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-PH03-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 2676601,
+      "sha256": "d092acda16f5e9b3db73109f5a7f92f9382f5e885900c5be4f6f887e111f6982"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2026-SC01-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 1733931,
+      "sha256": "452c08eff3b352e84ca06b9a0ab0a468e53016934360c5617e9a6a73d23637b9"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2027-CM01-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 1021570,
+      "sha256": "d33a66e8a0c1765e4ed38aa51c91bf459fdedd445fc42a1f001d17fdf496518b"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2027-CM02-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 1093508,
+      "sha256": "2e70a395e05b0a7a460ecd1020a8b7ca42d857388228df152ec11e6f52cff7d9"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2027-CM03-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 1102957,
+      "sha256": "122bb06f7795471837357954dbad87e611981b52017e1ae22cbfa6ede160dffb"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2027-ED01-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 1435127,
+      "sha256": "5b30819c718052a1e4fbcaa075cfd2f8f93cfe46aa8b1d4ec5748c34dcf6413c"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2027-L01-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 1012824,
+      "sha256": "1ae33ecbe001ed147dc7173e71a83f01090d98427bdae319439b679a305797ea"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2027-L03-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 1212257,
+      "sha256": "060a4d37d97a4204cb94722b57374b2bcf26ef29b12109c93a53910f851800b6"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2027-L04-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 967539,
+      "sha256": "11c26e0cbbf94f9b23c6f83d3e83276d0c02f8ea12a039683fc7cfdc3d2e8ed8"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2027-L05-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 925325,
+      "sha256": "699736b4fc117f56f4ab6df98dc9c720855679f7cc830076ed67ec483f301276"
+    },
+    {
+      "path": "seekingsota.com/specs/SS-2027-L06-spec.pdf",
+      "category": "registrar_spec_pdf",
+      "bytes": 949851,
+      "sha256": "fd76ff58c8d9cc269eab0ebaf38dd1d44f7014d3fe8510a4c2ce96cd60953e56"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-DR01-06-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 4511441,
+      "sha256": "be44aad0992a971fd0e1923c796081e8cb55232b462925ff82b47807ba370b56"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-DR07-12-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 4355754,
+      "sha256": "eb48d564a7988cb304f26731e89665010d4fa3510010251046dce4c2873148a1"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-DR13-18-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 4512912,
+      "sha256": "8a6cf273e5233257957b1573ca246d64574afc7dbee957e39b2a91dbc6e00efd"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-ED01-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 4781938,
+      "sha256": "2f6176175889b9a1d6ca0acfd1253ff9e65a58ac6f8347e9f5b62f7135977065"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-ED02-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 2094842,
+      "sha256": "7d7298f02a7780cd720d755e68b272d19ef023c395a13484713e9883f8a2cd87"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-ED03-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 4511560,
+      "sha256": "4e57bc418a204efa3ce9e9f47d314d81350c4289ea880a0dd620462cb6456edf"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-MQ01-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 3781350,
+      "sha256": "d62f3c693e1ceaebb1cf6cb5e09123216aa536d0788eb395d877330789076e3c"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-PH01-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 5658183,
+      "sha256": "bb83c5bac6cd698e7f0c1692f7b8fa8935b341a85a5eb2e2fedc3e92b927fee5"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-PH02-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 3761154,
+      "sha256": "3c949f71d9098fc177eb4e59adc5b0f4a6af436a5b7f73caa27a29086d49fbb1"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-PH03-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 4527530,
+      "sha256": "cbd3caca731c1a42f4b3601dad101a7657a401da7c6a4beb0ad6e31572e6d588"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2026-SC01-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 4141135,
+      "sha256": "4d964c7738f8595160dcb41af1a5b0ae400d5cc421527bcc5ebb5940f32653f4"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2027-CM01-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 3621068,
+      "sha256": "a6e3aa5bac0a7aac1abe2b8d7760f894187123229c8f3a9165f0174eeea64c44"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2027-CM02-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 2864592,
+      "sha256": "18a3f754f00105ff2e977f14eb5c838d7ac5e21e14cc05c7b37257cc8b7d28c6"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2027-CM03-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 3243343,
+      "sha256": "80b0c9bb8926be58e74cf82b074d33ce45333daf88c26ac29ceda291ed4b4a06"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2027-ED01-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 2084956,
+      "sha256": "c0443347391a1625d6482f976daf7467314e211088fc0f1dd3a318ac2e06f932"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2027-L01-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 1884980,
+      "sha256": "dd9173ca979e5e2673ab84d8a47e02371ea1a310bac5079e40fab69a5f5cf9bf"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2027-L03-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 2076411,
+      "sha256": "3e97f23fd779ce6730c36a8a9814f63f3d7e19188450d3a2fbaa1f76836fbd77"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2027-L04-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 1789745,
+      "sha256": "a96f37638571413587c70018b2842ef5e0566441c6c74f17f3c2572b4384ef9b"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2027-L05-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 1765979,
+      "sha256": "0d65814661b5b84c4824c0f555e15f178ceb39f4528c593dd200daff64199f0f"
+    },
+    {
+      "path": "seekingsota.com/tearsheets/SS-2027-L06-tearsheet.pdf",
+      "category": "collector_tearsheet_pdf",
+      "bytes": 1844747,
+      "sha256": "6dd7bc919e28bd797eeb217fb0a0426b12fa9630a42164b945f6a80f862a33a0"
+    }
+  ]
+}
