@@ -12,12 +12,12 @@
     "SSP-2026-M01-ES",
     "SSP-2026-M01-ZH"
   ],
-  "timestamp_utc": "2026-12-26T18:35:00Z",
+  "timestamp_utc": "2026-12-26T19:08:28Z",
   "hash_algorithm": "SHA-256",
   "opentimestamps_protocol": "OpenTimestamps v1 (Bitcoin blockchain anchoring)",
   "opentimestamps_proof": "https://seekingsota.com/.well-known/provenance-manifest-2026.json.ots",
   "artifact_count": 186,
-  "merkle_root_sha256": "edf18c88bbb40e4f1645ba3be378d37cdfaa666f1d613e9eba715513285cef27",
+  "merkle_root_sha256": "37a423a5a37e374abb112e8d51653b030361d4d28e9d573f0631dacbb9d369ef",
   "merkle_root_format": "sha256 of sorted '<sha256>  <path>\\n' lines (UTF-8)",
   "artifacts": [
     {
@@ -48,7 +48,7 @@
       "path": "exhibition-catalogue/output/kdp/cognitive-diet-cover-wrap.pdf",
       "category": "exhibition_book_master",
       "bytes": 1043475,
-      "sha256": "d5ee73738e9e843daeb01149a4db2f474886c7978de73d5399d2e4e4d0861820"
+      "sha256": "46616b8da180592d0ea8aba07b478230c7ebf0d73dd026964c20019d93ab113c"
     },
     {
       "path": "exhibition-catalogue/output/kdp/cognitive-diet-ebook-cover.jpg",
@@ -65,8 +65,8 @@
     {
       "path": "exhibition-catalogue/output/kdp/cognitive-diet-hardcover-wrap.pdf",
       "category": "exhibition_book_master",
-      "bytes": 1043489,
-      "sha256": "ada669f6f88321a4ba7a31bbd2506293baecd8fa7aa6c8381342533c137f33d7"
+      "bytes": 1043493,
+      "sha256": "b65d547d1147f81bf6e3531299b31c34d7b68c7c75c6929a419f1d29ec916cc9"
     },
     {
       "path": "exhibition-catalogue/output/kdp/cognitive-diet-interior-bleed.pdf",
@@ -83,8 +83,8 @@
     {
       "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-cover-wrap-de.pdf",
       "category": "exhibition_book_master",
-      "bytes": 1043881,
-      "sha256": "5a48c4821fb146336df9ef778fe7804dce489cab5b1ac6142f16f65f65e24665"
+      "bytes": 1043879,
+      "sha256": "66c8b66aee51f78ba5a68d5fe419f15379edff0a38d2c15d00a102f7c146da10"
     },
     {
       "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-ebook-cover-de.jpg",
@@ -101,8 +101,8 @@
     {
       "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-hardcover-wrap-de.pdf",
       "category": "exhibition_book_master",
-      "bytes": 1043925,
-      "sha256": "99c256fe8ef1ac8a58294d5b2619db5aae8d8203f43cb015750666c5770f38cf"
+      "bytes": 1043929,
+      "sha256": "a0d31dffe0602f3dd7c1c3af4867efe20727a022a0c43d0fc6e4b212500d4683"
     },
     {
       "path": "exhibition-catalogue/output/kdp/de/cognitive-diet-interior-bleed-de.pdf",
@@ -119,8 +119,8 @@
     {
       "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-cover-wrap-es.pdf",
       "category": "exhibition_book_master",
-      "bytes": 1043501,
-      "sha256": "26803530a1b8c1630d640107aedce45bed099777a0b362b5e384956300ed30c3"
+      "bytes": 1043505,
+      "sha256": "726c330500f77d2898d78fd853e512e148480183b280f32212e8a89eda4fd319"
     },
     {
       "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-ebook-cover-es.jpg",
@@ -138,7 +138,7 @@
       "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-hardcover-wrap-es.pdf",
       "category": "exhibition_book_master",
       "bytes": 1043514,
-      "sha256": "6cfa75f4bfbbca66026cd6e313f516a08dd06e18592e1935a48cb04be6528dd6"
+      "sha256": "1db3f0e5845dc0d6e61c8cd84d663fdfeee5c36381397b9a09e7d961e8d0d021"
     },
     {
       "path": "exhibition-catalogue/output/kdp/es/cognitive-diet-interior-bleed-es.pdf",
@@ -155,8 +155,8 @@
     {
       "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-cover-wrap-zh.pdf",
       "category": "exhibition_book_master",
-      "bytes": 1085808,
-      "sha256": "369b9852c8552edc577117db9ee3499b69502f1f43a90f3fe678265f6395d204"
+      "bytes": 1085810,
+      "sha256": "ca7e0fe38650e6ff9031ae00e74cba06735026c4feed4bbfe0bed61e67486d20"
     },
     {
       "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-ebook-cover-zh.jpg",
@@ -173,8 +173,8 @@
     {
       "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-hardcover-wrap-zh.pdf",
       "category": "exhibition_book_master",
-      "bytes": 1085886,
-      "sha256": "24dd599ca424179464b89d51fac3dc37ccea4cab23c390d5215f20c9ef48a78f"
+      "bytes": 1085883,
+      "sha256": "e469f0e68d877be8185c6aba8036f805a3c019dcf644ebcd5935b4c7f1d6edc2"
     },
     {
       "path": "exhibition-catalogue/output/kdp/zh/cognitive-diet-interior-bleed-zh.pdf",
