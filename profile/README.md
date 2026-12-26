@@ -2,47 +2,45 @@
 
 > **Systems of causality. Artifacts of human choice.**
 
-Independent European physical media-art and architectural sculpture studio rooted in Lake Constance and Swabian Jura material lineage. SeekingSota translates algorithmic attention, epistemic opacity, spatial drift, and robotic hesitation into durable physical works documented to ZKM Karlsruhe and Tate *Matters in Media Art* conservation standards.
+Independent European physical media-art and architectural sculpture studio between Lake Constance and the Swabian Jura. SeekingSota builds offline software, fabrication pipelines, and physical works that give autonomous systems durable material form, documented to ISO archival and ZKM Karlsruhe / Tate *Matters in Media Art* conservation standards.
 
 ---
 
-## Exhibition Trilogy (Deep-Time Causal Ring, 2026)
+## Deep-Time Causal Ring Exhibitions (2026)
 
-- **Exhibition 01 (2026): *Exogram: The Lonetal Shadow Play*** ([seekingsota.com/lonetal-shadow-play/](https://seekingsota.com/lonetal-shadow-play/)): Works 01-06 backlit calfskin cavern shadow-theater studies and a two-minute pentatonic five-hole bone-flute film staging 40,000-year-old Swabian Jura ivory sign constellations, closing at Work 06 (*The Clay Divergence*, 3350 BCE Uruk V ration ledger).
-- **Exhibition 02 (2026): *Cognitive Diet*** ([seekingsota.com/cognitive-diet/](https://seekingsota.com/cognitive-diet/)): Rooms 01-12 dusk architectural studies and 10 cm macro views giving seven days of algorithmic feed intake physical weight beneath domestic floorboards.
-- **Exhibition 03 (2026): *The Great Consolidation*** ([seekingsota.com/great-consolidation/](https://seekingsota.com/great-consolidation/)): Works 01-06 horizontal shadowbox reliquaries of unprinted Koehler direct-thermal paper and oxidized `CuZn37` brass tracing how plural hand-quilled paperolles compress through bronze siphons into three cellular spires, chalk-ash loops, and one blind-flanged margin.
+All three photographic and shadow-theater series are editioned at `5 + 2 AP + 1 EC` on archival cotton rag under museum acrylic.
 
----
-
-## Cycle 04 (2027-2028): Frontier AI Sculpture Slate & Commission Formats
-
-Zero-gate architectural elevations, point-load maps, 50 lx lighting ceilings, and ISO 10218-2:2025 safety schematics are hosted at [seekingsota.com/commissions/](https://seekingsota.com/commissions/).
-
-| Catalog ID | Work | Edition | Material & Conservation Architecture |
-|---|---|---|---|
-| `SS-2027-ED01` | **Opacity and Materiality Specimen Box** | 35 + 3 AP | Charcoal-linen and Lindau viridian velvet clamshell (`42 x 31 x 6.5 cm`) housing a silicon wafer, miniature robot-engraved anodized coupon, 65 mm caustic mini-lens, fading thermal and cotton-rag twin scrolls, solid brass caliper, and blind-stamped monograph |
-| `SS-2027-L01` | **The Unfaithful Witness** | 5 + 2 AP | Air-gapped wall vitrine (`140 x 80 x 16 cm`) pairing fading Koehler direct-thermal reasoning ribbons over a permanent 5-axis CNC matte-obsidian aluminum and oxidized bronze residual relief, shipped with a boxed cold-spare compute node |
-| `SS-2027-L03` | **Quantization Caustics** | 15 + 2 AP | Zero-software 100+ year passive optical sculpture: 5-axis single-point diamond-turned freeform lens in an oxidized-brass and blackened-steel cradle beneath one field-replaceable CRI 97 point-source LED |
-| `SS-2027-L04` | **The 60-Second Horizon** | 7 + 2 AP | Passive world-model stratigraphy vitrine (`120 x 60 x 14 cm`): six CNC ceramic-filled ivory-resin temporal drift slices flanking a subsurface laser-etched optical fused-silica 3D point-cloud monolith |
-| `SS-2027-L05` | **Trajectory Fossils: The 62% Machine** | 10 Unique 1/1 | Zero-motor wall relief (`110 x 150 cm`) of matte-obsidian anodized aluminum and raw `CuZn37` copper-brass diamond-engraved in studio by local Vision-Language-Action robotic hesitation trajectories |
-| `SS-2027-L06` | **The Contained Actuator** | 3 + 1 AP | Floor-standing ISO 10218-2:2025 interlocked blackened-steel and museum-glass vitrine (`110 x 185 x 110 cm`) with exterior solid-brass gravity `CAESURA` kill-switch, air-gapped matte-obsidian 6-axis cobot on a 5% duty cycle hovering over the four Swabian Jura ivory-resin sign blocks from Exhibition 01 to close the 40,000-year circle, and boxed cold-spare compute module |
-
-Three capped **2027 Commission Formats** accompany the slate: `SS-2027-CM01` (*Cognitive Diet: Private Telemetry Monolith*, `1/1 + 1 AP`), `SS-2027-CM02` (*Infrastructure Cartography: Regional Silo Frieze*, `3 + 1 AP`), and `SS-2027-CM03` (*Harmonic Mainframe: Offline Sonic Sculpture*, `3 + 1 AP`, backed by the air-gapped Rust WASM engine at [seekingsota.com/studio/#acoustic-engine](https://seekingsota.com/studio/#acoustic-engine)).
+- [*Exogram: The Lonetal Shadow Play*](https://seekingsota.com/lonetal-shadow-play/) pairs backlit scraped-cowhide (*wayang kulit putihan*) shadow works with a two-minute pentatonic five-hole bone-flute film mastered in 4K UHD, staging 40,000-year-old Swabian Jura carved ivory sign constellations through the 3350 BCE Uruk V clay threshold.
+- [*Cognitive Diet*](https://seekingsota.com/cognitive-diet/) pairs twelve dusk architectural room diptychs with 10 cm macro strips and a local thermal receipt calculator, giving seven days of algorithmic scrolling physical weight beneath domestic floorboards.
+- [*The Great Consolidation*](https://seekingsota.com/great-consolidation/) gathers six unprinted direct-thermal paperolles and oxidized `CuZn37` brass shadowbox reliquaries tracing plural hand-quilled craft through bronze siphons into stacked receipt spires, chalk-ash feedback loops, and one blind-flanged margin.
 
 ---
 
-## Conservation, Provenance & Public Discourse
+## Editions, Works on Paper & 2027-2028 Frontier AI Sculptures
 
-- **ZKM / Tate 7-Point Conservation Protocol**: All executable works operate strictly air-gapped on read-only local storage with zero external cloud or API dependencies, shipped with boxed cold spares, deterministic build manifests, and source escrow ([seekingsota.com/studio/](https://seekingsota.com/studio/)).
-- **EU AI Act Article 50 Provenance**: Every physical edition carries an engraved `CuZn37` brass verso plaque recording its SHA-256 asset and runtime manifest hash alongside explicit Article 50 transparency disclosures ([seekingsota.com/terms/](https://seekingsota.com/terms/)).
-- **Studio Policy on Public Discourse (Silent Exhibition Protocol)**: SeekingSota issues autonomous offline installations, physical works, conservation dossiers, and written technical monographs only. The studio declines interviews, podcasts, and live talks so interpretation stays anchored in deterministic physical evidence ([seekingsota.com/press-kit/](https://seekingsota.com/press-kit/)).
-- **Institutional Collaboration Tracks**: Acquisitions (`SS-2026` and `SS-2027` editions and commissions), Unattended Autonomous Installations, and Artistic Research & Fellowships across Asian art-and-technology laboratories ([seekingsota.com/studio/](https://seekingsota.com/studio/)).
+Physical editions and works on paper are executed to allocation upon acquisition and documented with Collector Acquisition Tear Sheets and ISO-128 Registrar Spec Sheets at [seekingsota.com/commissions/](https://seekingsota.com/commissions/) and [seekingsota.com/press-kit/#spec-sheets](https://seekingsota.com/press-kit/#spec-sheets).
+
+The 2026 physical editions and works on paper cover full-scale hand-chiseled Wukirsari *putihan* shadow-theater instruments (`SS-2026-SC01`), unique `1/1` black carbon India-ink preparatory stencil studies on 308 gsm cotton-rag paper with a 15 mm blind-embossed studio chop mark (`SS-2026-DR01` to `DR18`), numbered Lindau viridian collector boxes (*The Living Decay Specimen Box*, *Exogram Viridian Reliquary*, and *The Lonetal Ivory-Resin Sign Cabinet*), and the unique paperolles and oxidized-brass maquette (`SS-2026-MQ01`).
+
+For 2027 and 2028, the [Frontier AI Sculptures](https://seekingsota.com/commissions/#frontier-2027) unite *Opacity and Materiality Specimen Box* (`SS-2027-ED01`), *The Unfaithful Witness* (`L01`, air-gapped thermal reasoning ribbons over CNC obsidian-and-bronze residual relief), *Quantization Caustics* (`L03`, passive single-point diamond-turned freeform optical lens), *The 60-Second Horizon* (`L04`, CNC ivory-resin drift stratigraphy and fused-silica monolith), *Trajectory Fossils: The 62% Machine* (`L05`, VLA robotic hesitation trajectories engraved in aluminum and brass), and *The Contained Actuator* (`L06`, ISO 10218-2:2025 interlocked 6-axis cobot with exterior brass `CAESURA` kill-switch hovering over the four Swabian Jura sign blocks from *Exogram*). Three capped 2027 site-specific commissions accompany the slate: *Private Telemetry Monolith* (`CM01`), *Regional Silo Frieze* (`CM02`), and *Harmonic Mainframe: Offline Sonic Sculpture* (`CM03`), backed by the air-gapped Rust WebAssembly [acoustic conservation engine](https://seekingsota.com/studio/#acoustic-engine).
 
 ---
 
-## Studio & Registrar Links
+## Engineering Stack, Conservation & Correspondence
 
-- **Studio Practice & Conservation**: [seekingsota.com/studio/](https://seekingsota.com/studio/)
-- **2027-2028 Commissions & Spec Sheets**: [seekingsota.com/commissions/](https://seekingsota.com/commissions/)
-- **Zero-Gate Press Kit**: [seekingsota.com/press-kit/](https://seekingsota.com/press-kit/)
-- **Registrar & Curatorial Desk**: `registrar@seekingsota.com`
+The studio software stack separates the deterministic site, media-parity graph, ISO-128 spec builders, and Rust WASM DSP (`seekingsota-site`) from offline optimal-transport caustic optics, residual CNC relief, and robotic engraving pipelines (`seekingsota-fabrication-stack`).
+
+Executable works run strictly air-gapped on read-only local storage with zero cloud or API dependency, shipped with boxed cold-spare compute modules, source escrow, and engraved `CuZn37` brass verso provenance plaques under EU AI Act Article 50 ([seekingsota.com/terms/](https://seekingsota.com/terms/)).
+
+Under the Written Correspondence Policy (Silent Exhibition Protocol), SeekingSota issues physical works, autonomous offline installations, conservation dossiers, and written technical monographs only, and declines spoken interviews, podcasts, and live talks. Institutional collaboration tracks cover acquisitions, unattended installations, and artistic research fellowships across Asian art-and-technology laboratories.
+
+---
+
+## Studio Links
+
+- [Studio Practice & Conservation](https://seekingsota.com/studio/)
+- [Catalog of Works](https://seekingsota.com/works/)
+- [Commissions & Editions](https://seekingsota.com/commissions/)
+- [SeekingSota Press](https://seekingsota.com/press/)
+- [Open-Access Press & Media Kit](https://seekingsota.com/press-kit/)
+- Registrar Desk: `registrar@seekingsota.com`
